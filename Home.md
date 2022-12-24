@@ -41,7 +41,7 @@
 |02.|It should work on both electricity and battery|
 |03.|It should store papers after stamping|
 |04.|It should be portable|
-|05.|
+
 
 # PROBLEM DEFINATION VERSION 1.1
 Design a semi-automatic paper stamping machine which should be portable , works using both electricity and battery and it should store the stamped papers.
