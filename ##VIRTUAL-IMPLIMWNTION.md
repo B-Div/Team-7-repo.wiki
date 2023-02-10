@@ -1,0 +1,12 @@
+## SPRINT 1.
+|VIEW|DESIGN|
+|----|------|
+|TOP VIEW|--|
+|SIDE VIEW|--|
+|FRONT VIEW|--|
+##MODEL
+
+
+
+## SPRINT 2
+CIRCUIT STIMULATION
