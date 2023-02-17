@@ -1,6 +1,7 @@
 # **MENTOR**
-![Screenshot_20221224_205840](https://user-images.githubusercontent.com/120178332/210040367-c1c2b5e8-1012-4b9f-b320-b454be8984c3.png)
-### PROF.UMA PATIL
+!
+![1b95b29b-64e6-467b-aaa0-8448883e4b1e](https://user-images.githubusercontent.com/120178332/219611986-c1a8a5be-c589-4882-96c6-c1f6d562644f.jpg)
+### PROF.NIRANJAN PATTAR
 
 
 
