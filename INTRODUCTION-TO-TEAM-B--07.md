@@ -1,6 +1,6 @@
 # **MENTOR**
 !
-![1b95b29b-64e6-467b-aaa0-8448883e4b1e](https://user-images.githubusercontent.com/120178332/219611986-c1a8a5be-c589-4882-96c6-c1f6d562644f.jpg)
+!![](https://github.com/Sushant-2003/Sushant/blob/main/Screenshot_20221225_194708.png)
 ### PROF.NIRANJAN PATTAR
 
 
